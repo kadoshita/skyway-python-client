@@ -15,7 +15,7 @@
         "typescript": "^7.0.2"
     },
     "dependencies": {
-        "@skyway-sdk/core": "^2.5.1",
-        "@skyway-sdk/sfu-bot": "^2.2.8"
+        "@skyway-sdk/core": "^2.5.2",
+        "@skyway-sdk/sfu-bot": "^2.2.9"
     }
 }
